@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+kaggle
+mlflow==2.19.0
+ipykernel
